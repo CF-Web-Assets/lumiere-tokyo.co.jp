@@ -2,54 +2,202 @@
 <html>
 	<head>
 		<meta charset="utf-8" />
-		<meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+
+		<meta http-equiv="Cache-Control" content="no-store,no-cache,no-transform">
+		<meta http-equiv="Content-Script-Type" content="text/javascript">
+		<meta http-equiv="Content-Style-Type" content="text/css">
+		<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+		<meta http-equiv="Expires" content="Thu, 01 Jan 1970 00:00:00 GMT">
+		<meta http-equiv="Pragma" content="no-cache">
+		<meta name="author" content="Lumiere Co., Ltd.">
+		<meta name="format-detection" content="telephone=no, email=no, address=no">
+		<meta name="theme-color" content="#284BEC">
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Domain for non-web use</title>
+
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+		<meta name="apple-mobile-web-app-title" content="Sun Face">
+
+		<link rel="icon" href="./icons/icon.png" />
+		<link rel="apple-touch-icon" href="./icons/icon.jpg">
+
+		<meta property="og:description" content="Lumiere 株式会社">
+		<meta property="og:image" content="https:/lumiere-tokyo.co.jp/icons/ogp.jpg">
+		<meta property="og:site_name" content="Lumiere 株式会社">
+		<meta property="og:title" content="Lumiere 株式会社">
+		<meta property="og:type" content="website">
+		<meta property="og:url" content="https://lumiere-tokyo.co.jp/?r=ogp">
+
+		<title>Lumiere 株式会社 (ルミエール 株式会社)</title>
 
 		<style type="text/css">
-			html {
-				color-scheme: light dark;
-				background: #eee;
-				background: light-dark(#eee, #222);
+			html, body {
 				margin: 0;
 				padding: 0;
-				font: 16px/1.6 system-ui, sans-serif;
+				color-scheme: light dark;
+				background: light-dark(#eee,#222);
 			}
 
-			div {
-				width: 600px;
-				margin: 5em auto;
-				padding: 2em;
-				background: #fdfdff;
-				background: light-dark(#fdfdff, #333);
-				border-radius: 0.5em;
-				box-shadow: 2px 3px 7px 2px rgba(0, 0, 0, 0.02);
+			body {
+				max-width: 960px;
+				margin: 0 auto;
 			}
 
-			p {
-				opacity: 0.6;
-			}
-
-			a:link,
-			a:visited {
-				color: #38488f;
+			a, a:visited {
+				color: #284BEC;
 				text-decoration: none;
 			}
 
-			@media (max-width: 700px) {
-				div {
-					margin: 0 auto;
-					width: auto;
+			a img {
+				border: none;
+				outline: none;
+			}
+
+			img {
+				max-width: 100%;
+			}
+
+			header {
+				background-image: linear-gradient(#00000080, #00000080), url("./shop/main.jpeg");
+				background-repeat: no-repeat;
+				background-size: 100% auto;
+				background-position: center center;
+				width: 100%;
+				aspect-ratio: 2 / 1;
+				position: relative;
+				max-height: 50vh;
+			}
+
+			header section {
+				padding: 0.5em;
+				color: #FFFFFF;
+			}
+
+			main {
+				padding: 0.25em;
+				padding-top: 1em;
+				width: 100%;
+			}
+
+			footer {
+				padding: 0.25em;
+				background-color: #424242;
+				color: #CDCDCD;
+			}
+
+			footer a, footer a:visited {
+				color: #CDCDCD;
+			}
+
+			fieldset {
+				min-width: 0;
+				margin-bottom: 1em;
+				border: 1px solid #A0A0A0;
+			}
+
+			fieldset article {
+				display: flex;
+				width: 100%;
+				height: 480px;
+				max-height: 100vh;
+				overflow-x: auto;
+				overflow-y: hidden;
+			}
+
+			fieldset article img {
+				height: 100%;
+				width: auto;
+				max-width: 80vw;
+				margin-right: 1em;
+			}
+
+			fieldset iframe {
+				width: 100%;
+				max-height: 75vh;
+			}
+
+			legend {
+				font-weight: bold;
+				padding: 0 0.5em;
+			}
+
+			#title {
+				font-size: 32pt;
+				font-weight: bold;
+			}
+
+			#linkicon {
+				position: absolute;
+				right: 0;
+				bottom: 0;
+			}
+
+			#linkicon img {
+				padding: 0;
+				width: 40px;
+				margin-right: 20px;
+			}
+
+			#title a, #title a:visited {
+				color: #FFFFFF;
+				text-decoration: none;
+			}
+
+			@media (prefers-color-scheme: dark) {
+				a, a:visited {
+					color: #6B85FF;
 				}
 			}
 		</style>
 	</head>
 
 	<body>
-		<div>
-			<h1>example.com</h1>
-			<p>No descriptions</p>
-			<p></p>
-		</div>
+		<header>
+			<section id="catchcopy">
+			</section>
+			<section id="title">
+				<a href="/">Lumiere 株式会社</a>
+			</section>
+			<section id="linkicon">
+			</section>
+		</header>
+		<main>
+			<fieldset>
+				<legend>事業内容</legend>
+				<ul>
+					<li>スナック「<a href="https://bel-air1998.com/">Sun Face</a>」
+					</li>
+				</ul>
+			</fieldset>
+
+			<fieldset>
+				<legend>会社情報</legend>
+				<table>
+					<tr>
+						<td>法人番号</td>
+						<td>5011101093927</td>
+					</tr>
+					<tr>
+						<td>会社名</td>
+						<td>Lumiere 株式会社</td>
+					</tr>
+					<tr>
+						<td>会社名 (英語表記)</td>
+						<td>Lumiere Co., Ltd.</td>
+					</tr>
+					<tr>
+						<td>本社所在地</td>
+						<td>東京都新宿区百人町2丁目1番48号</td>
+					</tr>
+
+				</table>
+			</fieldset>
+		</main>
+
+		<footer>
+			&copy;2021-2026 <a href="https://lumiere-tokyo.co.jp/">Lumiere Co., Ltd</a><br>
+			Development by examples.net<br>
+		</footer>
 	</body>
+
 </html>
